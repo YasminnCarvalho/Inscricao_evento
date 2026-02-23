@@ -11,71 +11,56 @@
 
 </head>
 <body>
+    <div class="video-fundo">
+    <video autoplay muted loop>
+        <source src="festival.mp4" type="video/mp4">
+    </video>
+
+    <div class="conteudo">
+        <h1>FlowStage Festival</h1>
+        <h2>Ingressos disponíveis agora</h2>
+    </div>
+</div>
     <header>
         <nav>
             <h1>FlowStage Festival</h1>
+        <div class="icone">
+                <img src="icone.png" alt="icone">
+        </div>
         </nav>
-    </header>
-        
+    </header>  
+    
     <br><br>
 
-    <img src="festival.jpg" alt="festival">
+    <h2>Tabela de Preços</h2>
 
-    <br><br>
+<div class="cards">
 
-    <form id="formCadastro">
-        <label for="nome">Nome: </label>
-        <input type="text" name="nome" id="nome"
-        placeholder="Insira seu nome" required>
+  <div class="card">
+    <h3>Pista</h3>
+    <p class="preco">R$ 120</p>
+    <p>Aces'so área comum + Bar</p>
+    <a href="form.html" class="botao">Comprar</a>
+  </div>
 
-    <br><br>
+  <div class="card">
+    <h3>VIP</h3>
+    <p class="preco">R$ 250</p>
+    <p>Área exclusiva + Bar</p>
+    <a href="form.html" class="botao">Comprar</a>
+  </div>
 
-        <label for="email">Email: </label>
-        <input type="email" name="email" id="email"
-        placeholder="Insira seu email" required>
+  <div class="card">
+    <h3>Camarote</h3>
+    <p class="preco">R$ 400</p>
+    <p>Vista premium + Open Bar</p>
+    <a href="form.html" class="botao">Comprar</a>
+  </div>
 
-    <br><br>
-
-        <label for="telefone">Telefone: </label>
-        <input type="tel" name="telefone" id="telefone"
-        placeholder="(00) 00000-0000" required>
-
-    <br><br>
-
-      <h3>Tipo de Ingresso</h3>
-
-  <label>
-    <input type="radio" name="ingresso" value="pista" required>
-    Pista
-  </label>
-
-  <label>
-    <input type="radio" name="ingresso" value="vip">
-    VIP
-  </label>
-
-  <label>
-    <input type="radio" name="ingresso" value="camarote">
-    Camarote
-  </label>
-
-  <br><br>
-
-<label>
-  <input type="checkbox" name="newsletter" value="sim">
-  Receber atualizações por email
-</label>
-
-<br><br>
-
-    <button type="submit">Enviar</button>
-
-     </form>
+</div>
 
 <footer>
     <p>© 2026 FlowStage Festival | Todos os direitos reservados</p>
 </footer>
-
-     <script src="script.js"></script>
 </body>
 </html> 
